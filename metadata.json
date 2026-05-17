@@ -1,0 +1,8 @@
+{
+  "name": "Realtime AI Trend Radar",
+  "description": "An AI-powered dashboard for tracking real-time trends with sentiment analysis, toxicity scoring, and fake news detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
